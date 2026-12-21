@@ -1,0 +1,15 @@
+{
+  "name": "orbita-social-bot",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env social-bot.js",
+    "sample": "node --env-file-if-exists=.env social-bot.js --sample"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "ffmpeg-static": "^5.2.0",
+    "sharp": "^0.34.0"
+  }
+}
